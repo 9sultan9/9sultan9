@@ -18,23 +18,31 @@ Based in Riyadh, Saudi Arabia · Open to AI Forward Deployed Engineer / Applied 
 
 ### Featured work
 
-#### Bawwab — Saudi Regulatory Intelligence & Compliance Platform
+#### [Bawwab](https://github.com/9sultan9/bawwab) — Saudi Regulatory Intelligence & Compliance Platform
 
 Arabic RTL SaaS platform for Saudi regulatory compliance across Labor Law, PDPL, and ZATCA e-invoicing. Computes compliance health scores, active violations, financial exposure, and deadline alerts, with a Claude-powered compliance advisor, scenario simulator, and Python evaluation harness.
 
 **Stack:** Next.js · TypeScript · PostgreSQL · Prisma · Claude API · Python · Tailwind CSS · shadcn/ui
 
-#### Qyas — On-Premises RAG for DGA Compliance
+#### [Qyas](https://github.com/9sultan9/qyas) — On-Premises RAG for DGA Compliance
 
 Zero-egress RAG system that maps Digital Government Authority standards and institutional records into structured compliance documentation. Runs locally with Qwen through Ollama and Chroma vector search, with a multi-tenant architecture and per-tenant PostgreSQL schema isolation.
 
 **Stack:** FastAPI · Next.js · PostgreSQL · Chroma · Ollama/Qwen · Docker · AWS
 
-#### Prescription AI — Bilingual Clinical OCR & Medication Intelligence
+#### [Prescription AI](https://github.com/9sultan9/prescription-ai) — Bilingual Clinical OCR & Medication Intelligence
 
 Arabic/English medication platform combining Tesseract OCR and LLM extraction over 18,000+ indexed medicines. Migrated CSV/JSON data to indexed SQLite, improving search performance by 20–40x.
 
 **Stack:** Python · Flask · SQLite · Tesseract OCR · Groq LLaMA · Hugging Face
+
+#### [Bawwab Eval](https://github.com/9sultan9/bawwab-eval) — LLM Evaluation Harness for Arabic Regulatory Compliance
+
+Deterministic checks, LLM-as-judge scoring, and hallucination detection for a Saudi regulatory-compliance advisor, with CI-gateable reports. The repository publishes a sanitized runnable sample: synthetic Arabic cases across Labor Law, PDPL, and ZATCA, a generated evaluation report, and a passing CI gate.
+
+**Stack:** Python · Anthropic Claude API · LLM-as-judge · Regression testing · GitHub Actions
+
+I also write about evaluation practice — see the discussion [How should Arabic regulatory LLM advisors be evaluated?](https://github.com/9sultan9/bawwab/discussions/3) and my [AI FDE Stack](https://github.com/stars/9sultan9/lists/ai-fde-stack) of tools I build with.
 
 ### Experience highlight
 
