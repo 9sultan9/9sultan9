@@ -6,7 +6,7 @@ I take ambiguous operational workflows — the ones with no clean spec — and t
 
 Based in Riyadh, Saudi Arabia · Open to AI Forward Deployed Engineer / Applied AI roles · Remote and relocation ready
 
-[LinkedIn](https://www.linkedin.com/in/sultan-aldossari-2a7192363) · [Bawwab (live)](https://bawwab.netlify.app) · [AI FDE Stack](https://github.com/stars/9sultan9/lists/ai-fde-stack)
+[LinkedIn](https://www.linkedin.com/in/sultan-al-dawsari) · [Portfolio](https://sultanaldawsari.netlify.app) · [Bawwab (live)](https://bawwab.netlify.app) · [AI FDE Stack](https://github.com/stars/9sultan9/lists/ai-fde-stack)
 
 ### At a glance
 
@@ -111,4 +111,4 @@ Arabic (native) · English (professional)
 
 Open to **AI Forward Deployed Engineer** and **Applied AI Engineer** roles — Saudi enterprise/government teams, remote, or relocation. I embed with the team, scope where AI actually fits, and ship it inside your constraints: privacy, Arabic, and auditability included.
 
-[LinkedIn](https://www.linkedin.com/in/sultan-aldossari-2a7192363) · [Bawwab (live)](https://bawwab.netlify.app)
+[LinkedIn](https://www.linkedin.com/in/sultan-al-dawsari) · [Portfolio](https://sultanaldawsari.netlify.app) · [Bawwab (live)](https://bawwab.netlify.app)
